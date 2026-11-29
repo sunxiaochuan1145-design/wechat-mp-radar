@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "accounts": [
+    {
+      "name": "航大青年",
+      "sogou": "航大青年",
+      "biz": "",
+      "openid": "",
+      "rss": "http://127.0.0.1:8765/feed.xml",
+      "tag": "青年"
+    }
+  ],
+  "source_order": ["rss", "sogou", "mp_profile"],
+  "interval_sec": 5,
+  "timeout_sec": 8,
+  "summary": { "mode": "local", "max_chars": 220 },
+  "article_fetch": { "enabled": true, "max_per_run": 6, "max_chars": 2400 },
+  "cookies": { "sogou": "", "mp": "", "mp_key": "" },
+  "proxy": "",
+  "notify": { "webhook": "", "on": "new" }
+}
