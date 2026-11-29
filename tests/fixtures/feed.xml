@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>中国民航大学教务处</title>
+    <link>https://mp.weixin.qq.com/</link>
+    <description>样例源（自检用）</description>
+    <item>
+      <title>选课通知：2026 春季学期</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzA1MjM0NTUxNg==&amp;mid=2650000001&amp;idx=1&amp;sn=aaa111</link>
+      <pubDate>Fri, 28 Nov 2026 09:30:00 +0800</pubDate>
+      <description><![CDATA[<p>2026 春季学期选课将于 12 月 1 日 8:00 开始。</p>]]></description>
+    </item>
+    <item>
+      <title>关于做好期末考试工作的通知</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzA1MjM0NTUxNg==&amp;mid=2650000002&amp;idx=1&amp;sn=bbb222</link>
+      <pubDate>Thu, 27 Nov 2026 15:10:00 +0800</pubDate>
+      <description><![CDATA[<p>考试周安排见附件。</p>]]></description>
+    </item>
+    <item>
+      <title>学术讲座：民航安全文化</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzA1MjM0NTUxNg==&amp;mid=2650000003&amp;idx=1&amp;sn=ccc333</link>
+      <pubDate>Wed, 26 Nov 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[<p>主讲：王老师。</p>]]></description>
+    </item>
+  </channel>
+</rss>
