@@ -1,0 +1,14 @@
+# 依赖与运行期产物，不要提交
+config.json
+data/
+.mitm/
+_test/
+*.pyc
+__pycache__/
+.weixin-ocr.json
+.weixin-ocr.png
+.weixin-ocr.ocr.png
+.selftest-tmp/
+# 自己抓的看板截图
+dashboard-shot.png
+*.log
