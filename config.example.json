@@ -1,0 +1,98 @@
+{
+  "version": "1.0.0",
+  "accounts": [
+    {
+      "name": "中国民航大学",
+      "sogou": "中国民航大学",
+      "biz": "MzA5NTAyODA2OQ==",
+      "openid": "",
+      "rss": "",
+      "tag": "学校",
+      "source": "mp_profile"
+    },
+    {
+      "name": "中国民航大学教务处",
+      "sogou": "中国民航大学教务处",
+      "biz": "",
+      "openid": "",
+      "rss": "",
+      "tag": "教务",
+      "source": "weixin"
+    },
+    {
+      "name": "航大学工",
+      "sogou": "航大学工",
+      "biz": "",
+      "openid": "",
+      "rss": "",
+      "tag": "学工",
+      "source": "weixin"
+    },
+    {
+      "name": "航大青年",
+      "sogou": "航大青年",
+      "biz": "MjM5NDI5MjE2NQ==",
+      "openid": "",
+      "rss": "",
+      "tag": "青年",
+      "source": "mp_profile"
+    },
+    {
+      "name": "空管青年",
+      "sogou": "空管青年",
+      "biz": "MzA3MDgxNDgxMA==",
+      "openid": "",
+      "rss": "",
+      "tag": "空管",
+      "source": "mp_profile"
+    }
+  ],
+  "source_order": [
+    "rss",
+    "sogou",
+    "mp_profile"
+  ],
+  "interval_sec": 300,
+  "timeout_sec": 25,
+  "summary": {
+    "mode": "local",
+    "max_chars": 220
+  },
+  "article_fetch": {
+    "enabled": true,
+    "max_per_run": 6,
+    "max_chars": 2400
+  },
+  "cookies": {
+    "sogou": "",
+    "mp": "",
+    "mp_key": "",
+    "mp_uin": "",
+    "mp_pass_ticket": ""
+  },
+  "proxy": "",
+  "notify": {
+    "webhook": "",
+    "on": "new"
+  },
+  "focus": [
+    "选课",
+    "考试",
+    "报名",
+    "截止",
+    "讲座",
+    "招聘",
+    "成绩",
+    "奖学金",
+    "放假",
+    "停课"
+  ],
+  "window_days": 30,
+  "weixin": {
+    "passes": 3,
+    "scroll": 3
+  },
+  "mp": {
+    "pages": 2
+  }
+}
